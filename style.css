@@ -1,0 +1,205 @@
+
+/* 1. Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Website Background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff, #bfdbfe);
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+/* 3. Header */
+header {
+    background: linear-gradient(135deg, #0f172a, #1e40af);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #dbeafe;
+    font-size: 16px;
+}
+
+/* 4. Main Container */
+main {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* 5. All Sections */
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(30, 64, 175, 0.10);
+}
+
+/* 6. Section Headings */
+section h2 {
+    color: #1e40af;
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+/* 7. City Input */
+input {
+    width: 70%;
+    padding: 13px;
+    border: 2px solid #bfdbfe;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+/* 8. Button */
+button {
+    padding: 13px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e3a8a;
+    transform: translateY(-2px);
+}
+
+/* 9. Weather Result */
+#weatherResult {
+    margin-top: 20px;
+    padding: 15px;
+    background: #eff6ff;
+    border-radius: 8px;
+    color: #1e40af;
+}
+
+/* 10. Winter Tips */
+.tips ul {
+    padding-left: 25px;
+}
+
+.tips li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* 11. Alert Section */
+.alert {
+    border-left: 6px solid #f59e0b;
+}
+
+#alertMessage {
+    color: #92400e;
+    line-height: 1.6;
+}
+
+/* 12. Footer */
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* 13. Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    input {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    button {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+
+/* 7-Day Forecast */
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.forecast-card {
+    background: #eff6ff;
+    padding: 18px 10px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #bfdbfe;
+}
+
+.forecast-card h3 {
+    color: #1e40af;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.forecast-card p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.forecast-card .temp {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+/* Clothing Suggestions */
+
+#clothingResult {
+    background: #eff6ff;
+    border-radius: 12px;
+    padding: 18px;
+    line-height: 1.8;
+    color: #1e40af;
+}
+
+@media (max-width: 600px) {
+    .forecast-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+

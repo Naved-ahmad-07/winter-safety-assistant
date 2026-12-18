@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Winter Safety Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>❄️ Winter Safety Assistant</h1>
+        <p>Your smart companion for winter safety</p>
+    </header>
+
+    <main>
+
+        <section class="weather">
+            <h2>🌡️ Check Your Weather</h2>
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter your city"
+            >
+
+            <button onclick="getWeather()">
+                Check Weather
+            </button>
+
+            <div id="weatherResult">
+                Weather information will appear here.
+            </div>
+        </section>
+
+
+        <section class="forecast">
+            <h2>📅 7-Day Weather Forecast</h2>
+
+            <div id="forecastResult" class="forecast-grid">
+                Forecast will appear here.
+            </div>
+        </section>
+
+        <section class="clothing">
+            <h2>🧥 Smart Clothing Suggestions</h2>
+
+            <div id="clothingResult">
+                Clothing suggestions will appear here.
+            </div>
+        </section>
+
+
+        <section class="tips">
+            <h2>🧣 Winter Safety Tips</h2>
+
+            <ul>
+                <li>Wear warm clothes.</li>
+                <li>Drink enough water.</li>
+                <li>Keep yourself warm.</li>
+                <li>Avoid unnecessary exposure to cold.</li>
+            </ul>
+        </section>
+
+        <section class="alert">
+            <h2>⚠️ Cold Wave Alert</h2>
+            <p id="alertMessage">
+                Check your weather to see the alert.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for Winter Safety</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
