@@ -4,82 +4,192 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#081426">
 
-    <title>Winter Safety Assistant</title>
+    <title>Winter Safety Assistant | Stay Warm. Stay Safe.</title>
+    <meta name="description" content="Your smart winter companion with live weather, 7-day forecasts, clothing suggestions and cold wave alerts.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
 
-    <header>
-        <h1>❄️ Winter Safety Assistant</h1>
-        <p>Your smart companion for winter safety</p>
+    <header class="topbar">
+        <a class="brand" href="#">
+            <span class="brand-icon">❄</span>
+            <span>Winter<span class="brand-highlight">Guard</span></span>
+        </a>
+
+        <div class="header-status">
+            <span class="status-dot"></span>
+            WEATHER SAFETY DASHBOARD
+        </div>
     </header>
 
-    <main>
+    <main class="dashboard">
 
-        <section class="weather">
-            <h2>🌡️ Check Your Weather</h2>
+        <section class="hero">
+            <div class="hero-copy">
+                <span class="eyebrow"><span class="eyebrow-line"></span> YOUR PERSONAL WINTER COMPANION</span>
+                <h1>Stay warm.<br><span>Stay one step ahead.</span></h1>
+                <p>Real-time weather insights, smart clothing advice and winter safety alerts — all in one place.</p>
+            </div>
 
-            <input
-                type="text"
-                id="city"
-                placeholder="Enter your city"
-            >
-
-            <button onclick="getWeather()">
-                Check Weather
-            </button>
-
-            <div id="weatherResult">
-                Weather information will appear here.
+            <div class="hero-decoration" aria-hidden="true">
+                <div class="snow-ring ring-one"></div>
+                <div class="snow-ring ring-two"></div>
+                <div class="hero-snowflake">❄</div>
+                <span class="floating-snow snow-a">✦</span>
+                <span class="floating-snow snow-b">✧</span>
+                <span class="floating-snow snow-c">❄</span>
             </div>
         </section>
 
+        <section class="weather panel">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">LIVE WEATHER</span>
+                    <h2>Check your weather</h2>
+                    <p>Discover the weather conditions in your city.</p>
+                </div>
+                <span class="heading-icon">🌡️</span>
+            </div>
 
-        <section class="forecast">
-            <h2>📅 7-Day Weather Forecast</h2>
+            <div class="search-row">
+                <div class="input-wrap">
+                    <span class="search-icon">⌕</span>
+                    <input type="text" id="city" placeholder="Enter your city (e.g. Kanpur)" aria-label="Enter your city">
+                </div>
+                <button onclick="getWeather()" class="search-button">
+                    Check Weather <span>→</span>
+                </button>
+            </div>
+
+            <div id="weatherResult" class="weather-result">
+                <div class="empty-state">
+                    <span class="empty-icon">☁️</span>
+                    <div>
+                        <strong>Your weather snapshot awaits</strong>
+                        <p>Enter your city above to get live weather information.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecast panel">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">PLAN AHEAD</span>
+                    <h2>7-day forecast</h2>
+                    <p>A quick look at the weather for the coming days.</p>
+                </div>
+                <span class="heading-icon">📅</span>
+            </div>
 
             <div id="forecastResult" class="forecast-grid">
-                Forecast will appear here.
+                <div class="empty-state">
+                    <span class="empty-icon">🌤️</span>
+                    <div>
+                        <strong>Your weekly forecast will appear here</strong>
+                        <p>Check your city's weather to see the forecast.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section class="clothing">
-            <h2>🧥 Smart Clothing Suggestions</h2>
+        <section class="clothing panel">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">DRESS SMARTER</span>
+                    <h2>Smart clothing suggestions</h2>
+                    <p>Know what to wear before stepping outside.</p>
+                </div>
+                <span class="heading-icon">🧥</span>
+            </div>
 
-            <div id="clothingResult">
-                Clothing suggestions will appear here.
+            <div id="clothingResult" class="clothing-result">
+                <div class="empty-state">
+                    <span class="empty-icon">🧣</span>
+                    <div>
+                        <strong>Your winter outfit guide</strong>
+                        <p>Check the weather to receive clothing recommendations.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
+        <section class="tips panel">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">STAY PROTECTED</span>
+                    <h2>Winter safety essentials</h2>
+                    <p>Small habits can make a big difference.</p>
+                </div>
+                <span class="heading-icon">🛡️</span>
+            </div>
 
-        <section class="tips">
-            <h2>🧣 Winter Safety Tips</h2>
+            <div class="tips-grid">
+                <article class="tip-card">
+                    <span class="tip-icon">🧤</span>
+                    <div>
+                        <h3>Layer up</h3>
+                        <p>Wear warm layers, gloves and a cap to protect yourself from the cold.</p>
+                    </div>
+                </article>
 
-            <ul>
-                <li>Wear warm clothes.</li>
-                <li>Drink enough water.</li>
-                <li>Keep yourself warm.</li>
-                <li>Avoid unnecessary exposure to cold.</li>
-            </ul>
+                <article class="tip-card">
+                    <span class="tip-icon">💧</span>
+                    <div>
+                        <h3>Stay hydrated</h3>
+                        <p>Drink enough water even when you don't feel thirsty.</p>
+                    </div>
+                </article>
+
+                <article class="tip-card">
+                    <span class="tip-icon">🏠</span>
+                    <div>
+                        <h3>Keep warm indoors</h3>
+                        <p>Keep your living space comfortably warm and avoid cold drafts.</p>
+                    </div>
+                </article>
+
+                <article class="tip-card">
+                    <span class="tip-icon">🌫️</span>
+                    <div>
+                        <h3>Limit exposure</h3>
+                        <p>Avoid unnecessary outdoor exposure during extreme cold and fog.</p>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <section class="alert">
-            <h2>⚠️ Cold Wave Alert</h2>
-            <p id="alertMessage">
-                Check your weather to see the alert.
-            </p>
+        <section class="alert panel">
+            <div class="alert-symbol">⚠️</div>
+            <div class="alert-content">
+                <span class="section-kicker">WINTER SAFETY NOTICE</span>
+                <h2>Cold wave alert</h2>
+                <p id="alertMessage">Check your weather to see whether cold-wave precautions are needed.</p>
+            </div>
+            <span class="alert-decoration">❄</span>
         </section>
 
     </main>
 
-    <footer>
-        <p>Made with ❤️ for Winter Safety</p>
+    <footer class="footer">
+        <a class="brand footer-brand" href="#">
+            <span class="brand-icon">❄</span>
+            <span>Winter<span class="brand-highlight">Guard</span></span>
+        </a>
+        <p>Built with care for a safer winter. <span>♥</span></p>
+        <span class="footer-tag">STAY WARM. STAY SAFE.</span>
     </footer>
 
     <script src="script.js"></script>
-
 </body>
 </html>
