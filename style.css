@@ -1167,4 +1167,55 @@ a:focus-visible {
         padding: 16px;
     }
 }
+/* AI WINTER ADVISOR */
+.ai-advisor {
+    margin: 50px auto;
+    padding: 55px 30px;
+    max-width: 1100px;
+    text-align: center;
+    background: linear-gradient(135deg, #102b48, #071525);
+    border: 1px solid rgba(100, 200, 255, 0.3);
+    border-radius: 24px;
+    box-shadow: 0 15px 45px rgba(0, 150, 255, 0.12);
+}
 
+.ai-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.ai-tag {
+    color: #65d8ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.ai-advisor h2 {
+    color: #ffffff;
+    font-size: 32px;
+    margin: 18px 0;
+}
+
+.ai-advisor p {
+    color: #b8c9dc;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.ai-button {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 14px 28px;
+    color: #061525;
+    background: #65d8ff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.ai-button:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
